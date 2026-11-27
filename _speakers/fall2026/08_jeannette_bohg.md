@@ -29,7 +29,7 @@ affil2_link:
 img: jeannette_bohg.png
 
 # Talk title
-title: ""
+title: "Learning by Trying: Physical Reasoning from Puzzles to Contact"
 
 # Date of the talk
 talkdate: 3 December 2026
@@ -41,7 +41,8 @@ talktime: 11:00 hrs ET
 talklink: https://www.youtube.com/embed/rz5eV70xtvM
 
 # Talk abstract
-abstract: 
+abstract: |-
+  How much of physical intelligence must be built in, and how much can emerge from scale? In this talk, I will examine this question through three settings that share one requirement: the agent must act to find out. First, physical puzzles: Causal-PIK uses an explicit physics-informed prior to choose informative next trials and can outperform human solvers. Yet a frontier foundation model that observes only pixels now matches or exceeds human performance on some of the same puzzles under an equal attempt budget. Second, robots: The benchmark RoboARCade let’s a foundation model control a robot directly, so we can observe how it explores, fails, revises its plan, and tries again, much like a solver working through a physical puzzle. Third, contact: The benchmark ContactBench includes objects that look identical but demand different behavior, so success depends on sensing contact during interaction. Data may eventually close this gap, but today there is neither a clear interface between foundation models and contact sensing nor enough data to learn one. Until then, structure is what bridges it.
 ---
 
 <!-- Whatever you write below will be disregarded -->
