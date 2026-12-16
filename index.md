@@ -6,10 +6,10 @@ permalink: /
 nav_title: Home
 heading: Mila Robot Learning Seminar
 layout: seasons
-season: fall2026
+season: winter2027
 ---
 
-The [Robotics and Embodied AI Lab](https://montrealrobotics.ca/) and [Mila](https://mila.quebec/en/) are hosting the Fall 2026 edition of the Mila Robot Learning Seminar; a set of virtual talks by researchers in this field. Seminars usually take place at 11:00 Eastern time on Thursdays and are streamed on [our YouTube channel](https://www.youtube.com/channel/UCOouaBg4gHIlNvPkJn_8ooA){:target="_blank" rel="noopener"}.
+The [Robotics and Embodied AI Lab](https://montrealrobotics.ca/) and [Mila](https://mila.quebec/en/) are hosting the Winter 2027 edition of the Mila Robot Learning Seminar; a set of virtual talks by researchers in this field. Seminars usually take place at 11:00 Eastern time on Thursdays and are streamed on [our YouTube channel](https://www.youtube.com/channel/UCOouaBg4gHIlNvPkJn_8ooA){:target="_blank" rel="noopener"}.
 
 ![]({{ '/assets/img/banner.jpg' | relative_url }})
 
